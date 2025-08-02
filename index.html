@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Reservas de Gym</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gestión de Reservas de Gym</h1>
+    </header>
+
+    <section class="form-section">
+        <h2>Agregar / Editar Reserva</h2>
+        <form id="product-form">
+            <input type="hidden" id="product-id">
+            <label for="name">Nombre del Cliente:</label>
+            <input type="text" id="name" required>
+
+            <label for="category">Actividad:</label>
+            <input type="text" id="category" required>
+
+            <label for="price">Fecha y Hora:</label>
+            <input type="datetime-local" id="price" required>
+
+            <button type="submit">Guardar</button>
+        </form>
+    </section>
+
+    <section class="table-section">
+        <h2>Lista de Reservas</h2>
+        <input type="text" id="search" placeholder="Buscar por nombre o actividad...">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre del Cliente</th>
+                    <th>Actividad</th>
+                    <th>Fecha y Hora</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="product-table-body"></tbody>
+        </table>
+    </section>
+
+    <script src="storage.js"></script>
+    <script src="singleton_caliz/singleton.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
